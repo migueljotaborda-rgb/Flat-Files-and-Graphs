@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Backend/Backend.csproj" Id="ea7897d5-7cd2-4150-bf85-fde667ec5a3b" />
+  <Project Path="DeliveryRoutes/DeliveryRoutes.csproj" Id="ac7ddc20-469e-4226-b280-82928dc472b3" />
+</Solution>
